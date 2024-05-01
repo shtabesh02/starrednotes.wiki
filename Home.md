@@ -47,3 +47,14 @@ StarredNotes functions as an online learning platform where things are explained
   * Users should be able to view all their bookmarked articles/courses.
   * Users should be able to add to their bookmarks.
   * Users should be able to delete their article(s).
+## User stories:
+
+### Normal user:
+* I want to be able to read all the articles, enroll any course, and bookmark my favorite articles or course.
+* I want to be able to write down my notes and save them on my profile. So anytime I can refer to this...
+* I want to be able to take quizzes and save the result.
+### Instructor:
+* I want to be able to create my courses and publish them.
+* I want to be able to add a quiz for my course or article.
+### Admin user
+* Admin user has full access to the platform.
