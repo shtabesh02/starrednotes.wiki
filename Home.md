@@ -18,3 +18,32 @@ StarredNotes functions as an online learning platform where things are explained
 * `CourseComments`: every enrolled user can add their comments bellow the course.
 * `Quizzes`: Every course or article can have a quiz at the end.
 * `Questions`: All these questions can be added to the quizzes.
+## `StarredNotes` features scope:
+* Courses:
+  * Users should be able to view all the courses.
+  * Users (admin / instructor) should be able to create courses.
+  * Users (admin / instructor) should be able to update their course(s).
+  * Users (admin / instructor) should be able to delete their course(s).
+* Articles:
+  * Users should be able to view all the articles.
+  * Users should be able to write and publish articles.
+  * Users should be able to update their article(s).
+  * Users should be able to delete their article(s).
+* Notes:
+  * Users should be able to view only their own notes.
+  * Users should be able to write and save their notes.
+  * Users should be able to update their note(s).
+  * Users should be able to delete their article(s).
+* Quiz:
+  * Users should be able to view all the articles/courses with their quizzes.
+  * Users should be able to write and publish quizzes along their articles/courses.
+  * Users should be able to re-take the quizzes.
+* Questions:
+  * Users should be able to view all the questions.
+  * Users should be able to write and attach the questions to specific quizzes.
+  * Users should be able to update the questions.
+  * Users should be able to delete the questions.
+* Bookmarks:
+  * Users should be able to view all their bookmarked articles/courses.
+  * Users should be able to add to their bookmarks.
+  * Users should be able to delete their article(s).
