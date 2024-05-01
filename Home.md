@@ -16,3 +16,5 @@ StarredNotes functions as an online learning platform where things are explained
 * `Bookmarks`: everyone can bookmark their favorite articles or courses.
 * `ArticlesComments`: every user can add their comments bellow an article.
 * `CourseComments`: every enrolled user can add their comments bellow the course.
+* `Quizzes`: Every course or article can have a quiz at the end.
+* `Questions`: All these questions can be added to the quizzes.
